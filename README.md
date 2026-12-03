@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-02 23:03 | 岗位总数: **150**
+> 更新时间: 2026-12-03 11:28 | 岗位总数: **149**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,10 +12,10 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 27 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 19 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 29 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 17 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 54 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 50 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 49 |
 
 ## 筛选条件
 
@@ -33,13 +33,13 @@
 | --- | --- | --- |
 | [美团](jobs/美团.md) | ✅ 已接入 | 32 |
 | [百度](jobs/百度.md) | ✅ 已接入 | 25 |
-| [腾讯](jobs/腾讯.md) | ✅ 已接入 | 22 |
+| [腾讯](jobs/腾讯.md) | ✅ 已接入 | 21 |
 | [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 21 |
 | [快手](jobs/快手.md) | ✅ 已接入 | 16 |
-| [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 13 |
+| [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 14 |
 | [小红书](jobs/小红书.md) | ✅ 已接入 | 8 |
-| [飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md) | ✅ 已接入 | 5 |
 | [网易](jobs/网易.md) | ✅ 已接入 | 4 |
+| [飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md) | ✅ 已接入 | 4 |
 | [商汤科技](jobs/商汤.md) | ✅ 已接入 | 3 |
 | [字节跳动](jobs/字节跳动.md) | ✅ 已接入 | 1 |
 | MokaHR(DeepSeek/Kimi) | 🔧 调试中 | 0 |
@@ -55,7 +55,7 @@
 | 猎聘 | 📋 计划中 | - |
 | 脉脉 | 📋 计划中 | - |
 
-**✅ 已接入（11 家）**：[美团](jobs/美团.md)、[百度](jobs/百度.md)、[腾讯](jobs/腾讯.md)、[阿里巴巴(集团主站)](jobs/阿里巴巴.md)、[快手](jobs/快手.md)、[阿里巴巴](jobs/阿里巴巴.md)、[小红书](jobs/小红书.md)、[飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md)、[网易](jobs/网易.md)、[商汤科技](jobs/商汤.md)、[字节跳动](jobs/字节跳动.md)
+**✅ 已接入（11 家）**：[美团](jobs/美团.md)、[百度](jobs/百度.md)、[腾讯](jobs/腾讯.md)、[阿里巴巴(集团主站)](jobs/阿里巴巴.md)、[快手](jobs/快手.md)、[阿里巴巴](jobs/阿里巴巴.md)、[小红书](jobs/小红书.md)、[网易](jobs/网易.md)、[飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md)、[商汤科技](jobs/商汤.md)、[字节跳动](jobs/字节跳动.md)
 
 **🔧 调试中（5 家）**：MokaHR(DeepSeek/Kimi)、京东、华为、滴滴、蚂蚁集团（爬虫已编写，数据接入调试中）
 
@@ -65,17 +65,17 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 23小时前 | 🟢 | 8 | 8 |
-| 腾讯 | 23小时前 | 🟢 | 22 | 22 |
-| 商汤科技 | 23小时前 | 🟢 | 3 | 3 |
-| 阿里巴巴 | 23小时前 | 🟢 | 13 | 13 |
-| 网易 | 23小时前 | 🟢 | 4 | 4 |
-| 美团 | 23小时前 | 🟢 | 32 | 32 |
-| 快手 | 23小时前 | 🟢 | 16 | 16 |
-| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 23小时前 | 🟢 | 5 | 5 |
-| 字节跳动 | 23小时前 | 🟢 | 1 | 1 |
-| 百度 | 23小时前 | 🟢 | 25 | 25 |
-| 阿里巴巴(集团主站) | 23小时前 | 🟢 | 21 | 21 |
+| 小红书 | 11小时前 | 🟢 | 8 | 8 |
+| 腾讯 | 11小时前 | 🟢 | 21 | 21 |
+| 商汤科技 | 11小时前 | 🟢 | 3 | 3 |
+| 阿里巴巴 | 11小时前 | 🟢 | 14 | 14 |
+| 网易 | 11小时前 | 🟢 | 4 | 4 |
+| 美团 | 11小时前 | 🟢 | 32 | 32 |
+| 快手 | 11小时前 | 🟢 | 16 | 16 |
+| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 11小时前 | 🟢 | 4 | 4 |
+| 字节跳动 | 11小时前 | 🟢 | 1 | 1 |
+| 百度 | 11小时前 | 🟢 | 25 | 25 |
+| 阿里巴巴(集团主站) | 11小时前 | 🟢 | 21 | 21 |
 
 ---
 
@@ -85,21 +85,22 @@
 
 | 岗位 | 公司 | 已上线天数 | 首次发现 |
 | --- | --- | --- | --- |
-| 混元多模态大模型评测（北京/上海/深圳） | 腾讯 | 225天 | 2026-04-22 |
-| 千问事业部-AI应用&Agent测试专家-杭州/上海/深圳 | 阿里巴巴 | 225天 | 2026-04-22 |
-| AI计算测试开发工程师（J98291） | 百度 | 225天 | 2026-04-22 |
-| 商家Ai agent产品经理（J99223） | 百度 | 225天 | 2026-04-22 |
-| Agent产品经理（电商方向）（J99416） | 百度 | 225天 | 2026-04-22 |
-| AI 产品经理（私域Agent 方向）（J98474） | 百度 | 225天 | 2026-04-22 |
-| AIGC产品运营专家（J92347） | 百度 | 225天 | 2026-04-22 |
-| 商业AIGC产品经理（J94402） | 百度 | 225天 | 2026-04-22 |
-| 大模型评测工程师（J98467） | 百度 | 225天 | 2026-04-22 |
-| 大模型评测专家 | 美团 | 225天 | 2026-04-22 |
+| 混元多模态大模型评测（北京/上海/深圳） | 腾讯 | 226天 | 2026-04-22 |
+| 千问事业部-AI应用&Agent测试专家-杭州/上海/深圳 | 阿里巴巴 | 226天 | 2026-04-22 |
+| AI计算测试开发工程师（J98291） | 百度 | 226天 | 2026-04-22 |
+| 商家Ai agent产品经理（J99223） | 百度 | 226天 | 2026-04-22 |
+| Agent产品经理（电商方向）（J99416） | 百度 | 226天 | 2026-04-22 |
+| AI 产品经理（私域Agent 方向）（J98474） | 百度 | 226天 | 2026-04-22 |
+| AIGC产品运营专家（J92347） | 百度 | 226天 | 2026-04-22 |
+| 商业AIGC产品经理（J94402） | 百度 | 226天 | 2026-04-22 |
+| 大模型评测工程师（J98467） | 百度 | 226天 | 2026-04-22 |
+| 大模型评测专家 | 美团 | 226天 | 2026-04-22 |
 
 ### 快速下架岗位（≤7天已消失，竞争激烈）
 
 | 岗位 | 公司 | 在线天数 | 下架时间 |
 | --- | --- | --- | --- |
+| 阿里云智能-测试开发工程师/专家-云原生质量&稳定性团队 | 阿里巴巴 | 3天 | 2026-12-02 |
 | ATH-AI创新事业部-AI Agent 产品经理（harness方向）-Qoder | 阿里巴巴 | 3天 | 2026-12-02 |
 | 千问办公-AI应用评测-杭州 | 阿里巴巴 | 3天 | 2026-12-02 |
 | 晓天衡宇-大模型标注评测工程师-后端方向（成都） | 阿里巴巴 | 2天 | 2026-12-01 |
@@ -107,24 +108,23 @@
 | 菜鸟驿站-高级测试开发工程师-杭州 | 阿里巴巴 | 1天 | 2026-11-30 |
 | 千问事业部-内容安全自动化评测专家-北京 | 阿里巴巴 | 1天 | 2026-11-30 |
 | AI产品经理（评测方向） - 抖音电商 | 字节跳动 | 3天 | 2026-11-28 |
-| AI Agent产品交付专家 - 火山引擎 | 字节跳动 | 2天 | 2026-11-25 |
 
 ### JD 高频技能词（近30天在招岗位）
 
 | 技能 | 出现次数 |
 | --- | --- |
-| agent | 203 |
+| agent | 217 |
 | llm | 30 |
 | prompt | 25 |
 | java | 14 |
+| python | 13 |
 | rag | 12 |
-| python | 12 |
 | benchmark | 11 |
-| badcase | 5 |
+| typescript | 5 |
+| badcase | 4 |
 | ci/cd | 3 |
-| typescript | 3 |
-| go | 3 |
 | 大模型 | 2 |
+| go | 2 |
 | kubernetes | 2 |
 | aigc | 1 |
 | 数据分析 | 1 |
@@ -133,13 +133,12 @@
 
 ## 各公司岗位
 
-### [MiniMax](jobs/MiniMax.md)（3 个岗位）
+### [MiniMax](jobs/MiniMax.md)（2 个岗位）
 
-_测试开发(AI方向) 2 / Agent评测 1_
+_Agent评测 1 / 测试开发(AI方向) 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [Agent测试开发工程师-支付](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7651601796775069971/detail) | 测试开发(AI方向) | 北京 |  |
 | [高级测试开发工程师-Agent应用](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7663024680303872306/detail) | 测试开发(AI方向) | 上海 |  |
 | [大模型评测工程师](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7699463049644443940/detail) | Agent评测 | 北京 |  |
 
@@ -290,9 +289,9 @@ _Agent评测 17 / AI/Agent产品 12 / 大模型/AI测试 2 / 测试开发(AI方�
 | [用户产品经理-小美Agent方向](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3939735042&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-美团平台 |
 | [闪购-导购Agent产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4698722766&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-闪购事业部 |
 
-### [腾讯](jobs/腾讯.md)（22 个岗位）
+### [腾讯](jobs/腾讯.md)（21 个岗位）
 
-_AI/Agent产品 8 / 大模型/AI测试 5 / Agent评测 5 / 测试开发(AI方向) 4_
+_AI/Agent产品 7 / 大模型/AI测试 5 / Agent评测 5 / 测试开发(AI方向) 4_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -310,7 +309,6 @@ _AI/Agent产品 8 / 大模型/AI测试 5 / Agent评测 5 / 测试开发(AI方向
 | [微信小程序-大模型评测工程师-智能体方向](http://careers.tencent.com/jobdesc.html?postId=2089604837229641728) | Agent评测 | 广州 | WXG |
 | [混元多模态大模型评测（北京/上海/深圳）](http://careers.tencent.com/jobdesc.html?postId=1997884330793394176) | Agent评测 | 深圳 | TEG |
 | [腾讯云-AI Infra评测高级工程师](http://careers.tencent.com/jobdesc.html?postId=2095048211722059776) | Agent评测 | 深圳 | CSIG |
-| [AI产品经理-AI平台（Agent）方向](http://careers.tencent.com/jobdesc.html?postId=2088450750270324736) | AI/Agent产品 | 深圳 | CDG |
 | [WorkBuddy-Agent Harness 策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2098252455568654336) | AI/Agent产品 | 深圳 | CSIG |
 | [WorkBuddy-Agent Harness策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589033367093248) | AI/Agent产品 | 深圳 | CSIG |
 | [增长产品经理（AI/Agent 方向）](http://careers.tencent.com/jobdesc.html?postId=2089943379306786816) | AI/Agent产品 | 深圳 | PCG |
@@ -319,13 +317,15 @@ _AI/Agent产品 8 / 大模型/AI测试 5 / Agent评测 5 / 测试开发(AI方向
 | [腾讯元宝-大模型策略产品-语音方向](http://careers.tencent.com/jobdesc.html?postId=2101997688525602816) | AI/Agent产品 | 北京 | CSIG |
 | [证券-AI产品经理-Agent方向](http://careers.tencent.com/jobdesc.html?postId=2110653070814916608) | AI/Agent产品 | 深圳 | CDG |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（34 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（35 个岗位）
 
-_AI/Agent产品 16 / Agent评测 7 / 大模型/AI测试 6 / 测试开发(AI方向) 5_
+_AI/Agent产品 16 / 大模型/AI测试 8 / Agent评测 7 / 测试开发(AI方向) 4_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [千问事业部-AI应用&Agent测试专家-杭州/上海/深圳](https://talent.quark.cn/off-campus/position-detail?positionId=100010700004) | 大模型/AI测试 | 深圳 |  |
+| [千问事业部-AI应用研发工程师（夸克质量方向）-广州](https://talent.quark.cn/off-campus/position-detail?positionId=100061120002) | 大模型/AI测试 | 广州 |  |
+| [千问事业部-AI应用研发工程师（夸克质量方向）-广州](https://talent.alibaba.com/off-campus/position-detail?positionId=100061120002) | 大模型/AI测试 | 广州 |  |
 | [千问事业部-近场通信测试专家-杭州/深圳](https://talent.quark.cn/off-campus/position-detail?positionId=100058060003) | 大模型/AI测试 | 深圳 |  |
 | [千问事业部-高级AI应用研发工程师-多模态质量方向](https://talent.quark.cn/off-campus/position-detail?positionId=100032580002) | 大模型/AI测试 | 北京 |  |
 | [千问事业部-高级AI应用研发工程师-工具质量](https://talent.quark.cn/off-campus/position-detail?positionId=100033500001) | 大模型/AI测试 | 北京 |  |
@@ -334,7 +334,6 @@ _AI/Agent产品 16 / Agent评测 7 / 大模型/AI测试 6 / 测试开发(AI方�
 | [ATH事业群-AI测试开发工程师/专家岗位-Agent产品质量保障/研发效能/评测方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100015843004) | 测试开发(AI方向) | 杭州 |  |
 | [Token Foundry-大模型平台研发工程师-（测试开发）](https://talent.alibaba.com/off-campus/position-detail?positionId=100035520001) | 测试开发(AI方向) | 北京 |  |
 | [平头哥-AI软件测试开发工程师-上海](https://talent.alibaba.com/off-campus/position-detail?positionId=7000029606) | 测试开发(AI方向) | 上海 |  |
-| [阿里云智能-测试开发工程师/专家-云原生质量&稳定性团队](https://talent.alibaba.com/off-campus/position-detail?positionId=100057920009) | 测试开发(AI方向) | 杭州 |  |
 | [高德-高级测试开发工程师-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100048740003) | 测试开发(AI方向) | 北京 |  |
 | [ATH-大模型产品经理（评测方向）-医生平台](https://talent.alibaba.com/off-campus/position-detail?positionId=100059560004) | Agent评测 | 北京 |  |
 | [业务技术-Agent 评测工程师-AI 应用效果方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100059820006) | Agent评测 | 杭州 |  |
@@ -343,14 +342,14 @@ _AI/Agent产品 16 / Agent评测 7 / 大模型/AI测试 6 / 测试开发(AI方�
 | [数据技术及产品部-大模型评测研发工程师-杭州/北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100007720003) | Agent评测 | 北京 |  |
 | [晓天衡宇-大模型标注评测工程师-移动端方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100026180003) | Agent评测 | 杭州 |  |
 | [智能算法产品事业部-模型评测产品运营-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100011680033) | Agent评测 | 杭州 |  |
-| [千问事业部-AI agent产品经理-消费决策方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100041880001) | AI/Agent产品 | 北京 |  |
 | [千问事业部-AI agent产品经理-消费决策方向](https://talent.quark.cn/off-campus/position-detail?positionId=100041880001) | AI/Agent产品 | 北京 |  |
+| [千问事业部-AI agent产品经理-消费决策方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100041880001) | AI/Agent产品 | 北京 |  |
 | [千问事业部-AIGC产品专家-北京/广州](https://talent.quark.cn/off-campus/position-detail?positionId=100048440008) | AI/Agent产品 | 北京 |  |
-| [千问事业部-千问Agent 产品专家-AI 办公场景-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100018640019) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Agent 产品专家-AI 办公场景-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640019) | AI/Agent产品 | 北京 |  |
+| [千问事业部-千问Agent 产品专家-AI 办公场景-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100018640019) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Go-Agent 产品运营-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100055900003) | AI/Agent产品 | 北京 |  |
-| [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
+| [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
 | [千问事业部-用户产品经理-Agent](https://talent.quark.cn/off-campus/position-detail?positionId=100055960003) | AI/Agent产品 | 北京 |  |
 | [千问办公-AI产品经理-Agent策略](https://talent.alibaba.com/off-campus/position-detail?positionId=100048960006) | AI/Agent产品 | 杭州 |  |
 | [智能算法产品事业部-AI搜索产品经理（Agentic  Search灵感导购方向）-淘宝搜索](https://talent.alibaba.com/off-campus/position-detail?positionId=100040220005) | AI/Agent产品 | 北京 |  |
@@ -366,13 +365,13 @@ _AI/Agent产品 16 / Agent评测 7 / 大模型/AI测试 6 / 测试开发(AI方�
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 86 |
-| 深圳 | 20 |
-| 杭州 | 12 |
+| 北京 | 85 |
+| 深圳 | 19 |
+| 杭州 | 11 |
 | 上海 | 11 |
-| 广州 | 3 |
+| 广州 | 5 |
 | 成都 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-02 23:03。仅供求职参考。*
+*数据自动采集，更新于 2026-12-03 11:28。仅供求职参考。*
