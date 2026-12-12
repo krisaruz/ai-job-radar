@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-12 02:40 | 岗位总数: **146**
+> 更新时间: 2026-12-12 15:58 | 岗位总数: **138**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 18 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 57 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 49 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 45 |
 
 ## 筛选条件
@@ -31,8 +31,8 @@
 
 | 公司 | 状态 | 岗位数 |
 | --- | --- | --- |
-| [美团](jobs/美团.md) | ✅ 已接入 | 32 |
 | [百度](jobs/百度.md) | ✅ 已接入 | 24 |
+| [美团](jobs/美团.md) | ✅ 已接入 | 24 |
 | [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 21 |
 | [腾讯](jobs/腾讯.md) | ✅ 已接入 | 19 |
 | [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 15 |
@@ -55,7 +55,7 @@
 | 猎聘 | 📋 计划中 | - |
 | 脉脉 | 📋 计划中 | - |
 
-**✅ 已接入（11 家）**：[美团](jobs/美团.md)、[百度](jobs/百度.md)、[阿里巴巴(集团主站)](jobs/阿里巴巴.md)、[腾讯](jobs/腾讯.md)、[阿里巴巴](jobs/阿里巴巴.md)、[快手](jobs/快手.md)、[小红书](jobs/小红书.md)、[网易](jobs/网易.md)、[飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md)、[商汤科技](jobs/商汤.md)、[字节跳动](jobs/字节跳动.md)
+**✅ 已接入（11 家）**：[百度](jobs/百度.md)、[美团](jobs/美团.md)、[阿里巴巴(集团主站)](jobs/阿里巴巴.md)、[腾讯](jobs/腾讯.md)、[阿里巴巴](jobs/阿里巴巴.md)、[快手](jobs/快手.md)、[小红书](jobs/小红书.md)、[网易](jobs/网易.md)、[飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md)、[商汤科技](jobs/商汤.md)、[字节跳动](jobs/字节跳动.md)
 
 **🔧 调试中（5 家）**：MokaHR(DeepSeek/Kimi)、京东、华为、滴滴、蚂蚁集团（爬虫已编写，数据接入调试中）
 
@@ -65,17 +65,17 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 2小时前 | 🟢 | 8 | 8 |
-| 腾讯 | 2小时前 | 🟢 | 19 | 19 |
-| 商汤科技 | 2小时前 | 🟢 | 4 | 4 |
-| 阿里巴巴 | 2小时前 | 🟢 | 15 | 15 |
-| 网易 | 2小时前 | 🟢 | 4 | 4 |
-| 美团 | 2小时前 | 🟢 | 32 | 32 |
-| 快手 | 2小时前 | 🟢 | 14 | 14 |
-| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 2小时前 | 🟢 | 4 | 4 |
-| 字节跳动 | 2小时前 | 🟢 | 1 | 1 |
-| 百度 | 2小时前 | 🟢 | 24 | 24 |
-| 阿里巴巴(集团主站) | 2小时前 | 🟢 | 21 | 21 |
+| 小红书 | 15小时前 | 🟢 | 8 | 8 |
+| 腾讯 | 15小时前 | 🟢 | 19 | 19 |
+| 商汤科技 | 15小时前 | 🟢 | 4 | 4 |
+| 阿里巴巴 | 15小时前 | 🟢 | 15 | 15 |
+| 网易 | 15小时前 | 🟢 | 4 | 4 |
+| 美团 | 15小时前 | 🟢 | 24 | 24 |
+| 快手 | 15小时前 | 🟢 | 14 | 14 |
+| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 15小时前 | 🟢 | 4 | 4 |
+| 字节跳动 | 15小时前 | 🟢 | 1 | 1 |
+| 百度 | 15小时前 | 🟢 | 24 | 24 |
+| 阿里巴巴(集团主站) | 15小时前 | 🟢 | 21 | 21 |
 
 ---
 
@@ -100,20 +100,20 @@
 
 | 岗位 | 公司 | 在线天数 | 下架时间 |
 | --- | --- | --- | --- |
+| Agent评测负责人 | 美团 | 5天 | 2026-12-12 |
 | 阿里云智能-Agent平台产品专家-杭州 | 阿里巴巴 | 1天 | 2026-12-07 |
+| LongCat-基座Agent评测分析算法研究员 | 美团 | 6天 | 2026-12-12 |
+| AI 评测专家（设计 Agent 与生成式 UI 方向） | 美团 | 6天 | 2026-12-12 |
 | 海外质量策略运营专家 | 小红书 | 2天 | 2026-12-08 |
 | 千问事业部-AI agent产品经理-消费决策方向 | 阿里巴巴 | 4天 | 2026-12-03 |
 | Token Foundry-大模型平台研发工程师-（测试开发） | 阿里巴巴 | 7天 | 2026-12-06 |
 | 千问办公-AI产品经理-Agent策略 | 阿里巴巴 | 5天 | 2026-12-04 |
-| 阿里云智能-测试开发工程师/专家-云原生质量&稳定性团队 | 阿里巴巴 | 3天 | 2026-12-02 |
-| 晓天衡宇-大模型标注评测工程师-后端方向（成都） | 阿里巴巴 | 2天 | 2026-12-01 |
-| 晓天衡宇-大模型标注评测工程师-系统底层方向（成都） | 阿里巴巴 | 2天 | 2026-12-01 |
 
 ### JD 高频技能词（近30天在招岗位）
 
 | 技能 | 出现次数 |
 | --- | --- |
-| agent | 209 |
+| agent | 205 |
 | llm | 31 |
 | prompt | 19 |
 | python | 15 |
@@ -248,31 +248,23 @@ _大模型/AI测试 4_
 | 资深服务端测试工程师（七日世界） | 大模型/AI测试 | 上海 | 质量保障中心 |
 | 高级/资深测试工程师 | 大模型/AI测试 | 杭州 | 支付事业部 |
 
-### [美团](jobs/美团.md)（32 个岗位）
+### [美团](jobs/美团.md)（24 个岗位）
 
-_Agent评测 17 / AI/Agent产品 12 / 大模型/AI测试 2 / 测试开发(AI方向) 1_
+_AI/Agent产品 12 / Agent评测 9 / 大模型/AI测试 2 / 测试开发(AI方向) 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [AI测试专家](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4754858709&highlightType=social) | 大模型/AI测试 | 北京 | 核心本地商业-业务研发平台 |
 | [Agent稳定性测试工程师](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4701960271&highlightType=social) | 大模型/AI测试 | 北京 | 核心本地商业-基础研发平台 |
 | [高级测试开发工程师](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4721277378&highlightType=social) | 测试开发(AI方向) | 北京 | 核心本地商业-基础研发平台 |
-| [AI 评测专家（设计 Agent 与生成式 UI 方向）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977227808&highlightType=social) | Agent评测 | 北京 | 核心本地商业-美团平台 |
 | [AI评测产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4877708574&highlightType=social) | Agent评测 | 北京 | 核心本地商业-美团平台 |
 | [Agent 评测产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4777203989&highlightType=social) | Agent评测 | 北京 | 核心本地商业-基础研发平台 |
-| [Agent评测专家](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4943066155&highlightType=social) | Agent评测 | 北京 | 核心本地商业-业务研发平台 |
-| [Agent评测工程师](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4901961935&highlightType=social) | Agent评测 | 北京 | 核心本地商业-业务研发平台 |
-| [Agent评测负责人](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4981989837&highlightType=social) | Agent评测 | 北京 | 核心本地商业-业务研发平台 |
 | [LongCat - Agent评测产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3506281745&highlightType=social) | Agent评测 | 北京 | 核心本地商业-基础研发平台 |
-| [LongCat - 基座大模型算法研究员（多模态评测方向）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3848257556&highlightType=social) | Agent评测 | 北京 | 核心本地商业-基础研发平台 |
-| [LongCat - 基座大模型评测分析算法研究员](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3057805095&highlightType=social) | Agent评测 | 上海 | 核心本地商业-基础研发平台 |
-| [LongCat-基座Agent评测分析算法研究员](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977027378&highlightType=social) | Agent评测 | 北京 | 核心本地商业-基础研发平台 |
 | [LongCat大模型 - Agent 评测产品经理（欢迎算法/工程转型）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4301295312&highlightType=social) | Agent评测 | 北京 | 核心本地商业-基础研发平台 |
 | [大模型评测专家](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4387197037&highlightType=social) | Agent评测 | 北京 | 核心本地商业-美团平台 |
 | [大模型评测资深专家](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4950692713&highlightType=social) | Agent评测 | 北京 | 核心本地商业-业务研发平台 |
 | [客服大模型评测负责人](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4735731096&highlightType=social) | Agent评测 | 北京 |  |
 | [技术社区运营（大模型评测方向）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3246787138&highlightType=social) | Agent评测 | 北京 | 核心本地商业-基础研发平台 |
-| [点评技术-Agent评测工程师](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4976974873&highlightType=social) | Agent评测 | 北京 | 核心本地商业-业务研发平台 |
 | [评测平台开发](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4947492720&highlightType=social) | Agent评测 | 北京 | 核心本地商业-业务研发平台 |
 | [AI Agent 产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4780465156&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-美团平台 |
 | [AI Agent 产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4613923553&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-基础研发平台 |
@@ -362,12 +354,12 @@ _Agent评测 12 / AI/Agent产品 10 / 大模型/AI测试 9 / 测试开发(AI方�
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 91 |
+| 北京 | 84 |
 | 深圳 | 16 |
 | 杭州 | 10 |
-| 上海 | 8 |
+| 上海 | 7 |
 | 广州 | 6 |
 
 ---
 
-*数据自动采集，更新于 2026-12-12 02:40。仅供求职参考。*
+*数据自动采集，更新于 2026-12-12 15:58。仅供求职参考。*
