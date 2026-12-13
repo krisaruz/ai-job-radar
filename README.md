@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-13 01:22 | 岗位总数: **146**
+> 更新时间: 2026-12-13 14:46 | 岗位总数: **147**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 18 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 57 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 58 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 45 |
 
 ## 筛选条件
@@ -36,7 +36,7 @@
 | [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 21 |
 | [腾讯](jobs/腾讯.md) | ✅ 已接入 | 19 |
 | [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 15 |
-| [快手](jobs/快手.md) | ✅ 已接入 | 14 |
+| [快手](jobs/快手.md) | ✅ 已接入 | 15 |
 | [小红书](jobs/小红书.md) | ✅ 已接入 | 8 |
 | [网易](jobs/网易.md) | ✅ 已接入 | 4 |
 | [飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md) | ✅ 已接入 | 4 |
@@ -65,17 +65,17 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 1小时前 | 🟢 | 8 | 8 |
-| 腾讯 | 1小时前 | 🟢 | 19 | 19 |
-| 商汤科技 | 1小时前 | 🟢 | 4 | 4 |
-| 阿里巴巴 | 1小时前 | 🟢 | 15 | 15 |
-| 网易 | 1小时前 | 🟢 | 4 | 4 |
-| 美团 | 1小时前 | 🟢 | 32 | 32 |
-| 快手 | 1小时前 | 🟢 | 14 | 14 |
-| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 1小时前 | 🟢 | 4 | 4 |
-| 字节跳动 | 1小时前 | 🟢 | 1 | 1 |
-| 百度 | 1小时前 | 🟢 | 24 | 24 |
-| 阿里巴巴(集团主站) | 1小时前 | 🟢 | 21 | 21 |
+| 小红书 | 14小时前 | 🟢 | 8 | 8 |
+| 腾讯 | 14小时前 | 🟢 | 19 | 19 |
+| 商汤科技 | 14小时前 | 🟢 | 4 | 4 |
+| 阿里巴巴 | 14小时前 | 🟢 | 15 | 15 |
+| 网易 | 14小时前 | 🟢 | 4 | 4 |
+| 美团 | 14小时前 | 🟢 | 32 | 32 |
+| 快手 | 14小时前 | 🟢 | 15 | 15 |
+| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 14小时前 | 🟢 | 4 | 4 |
+| 字节跳动 | 14小时前 | 🟢 | 1 | 1 |
+| 百度 | 14小时前 | 🟢 | 24 | 24 |
+| 阿里巴巴(集团主站) | 14小时前 | 🟢 | 21 | 21 |
 
 ---
 
@@ -113,7 +113,7 @@
 
 | 技能 | 出现次数 |
 | --- | --- |
-| agent | 209 |
+| agent | 210 |
 | llm | 31 |
 | prompt | 19 |
 | python | 15 |
@@ -176,9 +176,9 @@ _Agent评测 7 / 大模型/AI测试 1_
 | [评测自进化Leader](https://job.xiaohongshu.com/social/position/21976) | Agent评测 | 上海 | 后端开发 |
 | [资深 AI 评测岗（大模型 / Agent）](https://job.xiaohongshu.com/social/position/23153) | Agent评测 | 北京 | 大模型 |
 
-### [快手](jobs/快手.md)（14 个岗位）
+### [快手](jobs/快手.md)（15 个岗位）
 
-_Agent评测 7 / 大模型/AI测试 5 / 测试开发(AI方向) 1 / AI/Agent产品 1_
+_Agent评测 8 / 大模型/AI测试 5 / 测试开发(AI方向) 1 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -190,6 +190,7 @@ _Agent评测 7 / 大模型/AI测试 5 / 测试开发(AI方向) 1 / AI/Agent产�
 | [商业化AI测试开发-【KSIB】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/28814) | 测试开发(AI方向) |  |  |
 | [AI 评测平台产品经理（可灵AI专项）](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31740) | Agent评测 |  |  |
 | [AI美学评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31115) | Agent评测 |  |  |
+| [多模态大模型评测工程师-【可灵AI专项】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31300) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33670) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/29782) | Agent评测 |  |  |
 | [大模型评测算法工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/30460) | Agent评测 |  |  |
@@ -370,4 +371,4 @@ _Agent评测 12 / AI/Agent产品 10 / 大模型/AI测试 9 / 测试开发(AI方�
 
 ---
 
-*数据自动采集，更新于 2026-12-13 01:22。仅供求职参考。*
+*数据自动采集，更新于 2026-12-13 14:46。仅供求职参考。*
