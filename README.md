@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-16 12:38 | 岗位总数: **157**
+> 更新时间: 2026-12-16 19:43 | 岗位总数: **156**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -15,7 +15,7 @@
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 27 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 19 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 62 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 49 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 48 |
 
 ## 筛选条件
 
@@ -34,7 +34,7 @@
 | [美团](jobs/美团.md) | ✅ 已接入 | 34 |
 | [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 28 |
 | [百度](jobs/百度.md) | ✅ 已接入 | 24 |
-| [腾讯](jobs/腾讯.md) | ✅ 已接入 | 19 |
+| [腾讯](jobs/腾讯.md) | ✅ 已接入 | 18 |
 | [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 15 |
 | [快手](jobs/快手.md) | ✅ 已接入 | 15 |
 | [小红书](jobs/小红书.md) | ✅ 已接入 | 7 |
@@ -65,17 +65,17 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 12小时前 | 🟢 | 7 | 7 |
-| 腾讯 | 12小时前 | 🟢 | 19 | 19 |
-| 商汤科技 | 12小时前 | 🟢 | 5 | 5 |
-| 阿里巴巴 | 12小时前 | 🟢 | 15 | 15 |
-| 网易 | 12小时前 | 🟢 | 5 | 5 |
-| 美团 | 12小时前 | 🟢 | 34 | 34 |
-| 快手 | 12小时前 | 🟢 | 15 | 15 |
-| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 12小时前 | 🟢 | 4 | 4 |
-| 字节跳动 | 12小时前 | 🟢 | 1 | 1 |
-| 百度 | 12小时前 | 🟢 | 24 | 24 |
-| 阿里巴巴(集团主站) | 12小时前 | 🟢 | 28 | 28 |
+| 小红书 | 19小时前 | 🟢 | 7 | 7 |
+| 腾讯 | 19小时前 | 🟢 | 18 | 18 |
+| 商汤科技 | 19小时前 | 🟢 | 5 | 5 |
+| 阿里巴巴 | 19小时前 | 🟢 | 15 | 15 |
+| 网易 | 19小时前 | 🟢 | 5 | 5 |
+| 美团 | 19小时前 | 🟢 | 34 | 34 |
+| 快手 | 19小时前 | 🟢 | 15 | 15 |
+| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 19小时前 | 🟢 | 4 | 4 |
+| 字节跳动 | 19小时前 | 🟢 | 1 | 1 |
+| 百度 | 19小时前 | 🟢 | 24 | 24 |
+| 阿里巴巴(集团主站) | 19小时前 | 🟢 | 28 | 28 |
 
 ---
 
@@ -291,9 +291,9 @@ _Agent评测 18 / AI/Agent产品 13 / 大模型/AI测试 2 / 测试开发(AI方�
 | [用户产品经理-小美Agent方向](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3939735042&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-美团平台 |
 | [闪购-导购Agent产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4698722766&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-闪购事业部 |
 
-### [腾讯](jobs/腾讯.md)（19 个岗位）
+### [腾讯](jobs/腾讯.md)（18 个岗位）
 
-_AI/Agent产品 9 / Agent评测 4 / 大模型/AI测试 3 / 测试开发(AI方向) 3_
+_AI/Agent产品 8 / Agent评测 4 / 大模型/AI测试 3 / 测试开发(AI方向) 3_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -311,7 +311,6 @@ _AI/Agent产品 9 / Agent评测 4 / 大模型/AI测试 3 / 测试开发(AI方向
 | [WorkBuddy-Agent Harness策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589033367093248) | AI/Agent产品 | 深圳 | CSIG |
 | [元宝-AI策略产品经理-Agent方向](http://careers.tencent.com/jobdesc.html?postId=2038573214170509312) | AI/Agent产品 | 北京 | CSIG |
 | [增长产品经理（AI/Agent 方向）](http://careers.tencent.com/jobdesc.html?postId=2089943379306786816) | AI/Agent产品 | 深圳 | PCG |
-| [服务Agent产品经理](http://careers.tencent.com/jobdesc.html?postId=2113112723431796736) | AI/Agent产品 | 深圳 | CSIG |
 | [腾讯云-Agent Runtime高级技术产品经理(北京/深圳)](http://careers.tencent.com/jobdesc.html?postId=2115025978001637376) | AI/Agent产品 | 深圳 | CSIG |
 | [腾讯云-AgentRuntime研发高级工程师for AI产品](http://careers.tencent.com/jobdesc.html?postId=2124695003434496000) | AI/Agent产品 | 深圳 | CSIG |
 | [腾讯元宝-大模型策略产品-语音方向](http://careers.tencent.com/jobdesc.html?postId=2101997688525602816) | AI/Agent产品 | 北京 | CSIG |
@@ -364,7 +363,7 @@ _Agent评测 14 / AI/Agent产品 13 / 大模型/AI测试 10 / 测试开发(AI方
 | [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
 | [千问事业部-用户产品经理-Agent](https://talent.quark.cn/off-campus/position-detail?positionId=100055960003) | AI/Agent产品 | 北京 |  |
 | [千问事业部-用户产品经理-Agent](https://talent.alibaba.com/off-campus/position-detail?positionId=100055960003) | AI/Agent产品 | 北京 |  |
-| [阿里控股-Agent产品经理-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100049480001) | AI/Agent产品 | 杭州 |  |
+| [阿里控股-Agent产品经理-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100049480001) | AI/Agent产品 | 北京 |  |
 | [高德-资深产品经理-车载Agent 方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100042400002) | AI/Agent产品 | 北京 |  |
 
 ---
@@ -373,13 +372,13 @@ _Agent评测 14 / AI/Agent产品 13 / 大模型/AI测试 10 / 测试开发(AI方
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 99 |
-| 深圳 | 17 |
-| 杭州 | 11 |
+| 北京 | 100 |
+| 深圳 | 16 |
+| 杭州 | 10 |
 | 上海 | 7 |
 | 广州 | 6 |
 | 成都 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-16 12:38。仅供求职参考。*
+*数据自动采集，更新于 2026-12-16 19:43。仅供求职参考。*
