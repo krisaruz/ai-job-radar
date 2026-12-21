@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-21 07:31 | 岗位总数: **139**
+> 更新时间: 2026-12-21 19:07 | 岗位总数: **142**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -13,8 +13,8 @@
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 22 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 13 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 57 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 14 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 59 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 47 |
 
 ## 筛选条件
@@ -34,13 +34,13 @@
 | [美团](jobs/美团.md) | ✅ 已接入 | 33 |
 | [百度](jobs/百度.md) | ✅ 已接入 | 24 |
 | [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 23 |
-| [腾讯](jobs/腾讯.md) | ✅ 已接入 | 15 |
-| [快手](jobs/快手.md) | ✅ 已接入 | 15 |
+| [腾讯](jobs/腾讯.md) | ✅ 已接入 | 16 |
+| [快手](jobs/快手.md) | ✅ 已接入 | 16 |
 | [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 9 |
 | [小红书](jobs/小红书.md) | ✅ 已接入 | 7 |
 | [网易](jobs/网易.md) | ✅ 已接入 | 5 |
 | [商汤科技](jobs/商汤.md) | ✅ 已接入 | 5 |
-| [飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md) | ✅ 已接入 | 3 |
+| [飞书招聘(MiniMax/智谱AI/零一万物/百川)](jobs/MiniMax.md) | ✅ 已接入 | 4 |
 | MokaHR(DeepSeek/Kimi) | 🔧 调试中 | 0 |
 | 京东 | 🔧 调试中 | 0 |
 | 华为 | 🔧 调试中 | 0 |
@@ -65,16 +65,16 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 7小时前 | 🟢 | 7 | 7 |
-| 腾讯 | 7小时前 | 🟢 | 15 | 15 |
-| 商汤科技 | 7小时前 | 🟢 | 5 | 5 |
-| 阿里巴巴 | 7小时前 | 🟢 | 9 | 9 |
-| 网易 | 7小时前 | 🟢 | 5 | 5 |
-| 美团 | 7小时前 | 🟢 | 33 | 33 |
-| 快手 | 7小时前 | 🟢 | 15 | 15 |
-| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 7小时前 | 🟢 | 3 | 3 |
-| 百度 | 7小时前 | 🟢 | 24 | 24 |
-| 阿里巴巴(集团主站) | 7小时前 | 🟢 | 23 | 23 |
+| 小红书 | 19小时前 | 🟢 | 7 | 7 |
+| 腾讯 | 19小时前 | 🟢 | 16 | 16 |
+| 商汤科技 | 19小时前 | 🟢 | 5 | 5 |
+| 阿里巴巴 | 19小时前 | 🟢 | 9 | 9 |
+| 网易 | 19小时前 | 🟢 | 5 | 5 |
+| 美团 | 19小时前 | 🟢 | 33 | 33 |
+| 快手 | 19小时前 | 🟢 | 16 | 16 |
+| 飞书招聘(MiniMax/智谱AI/零一万物/百川) | 19小时前 | 🟢 | 4 | 4 |
+| 百度 | 19小时前 | 🟢 | 24 | 24 |
+| 阿里巴巴(集团主站) | 19小时前 | 🟢 | 23 | 23 |
 
 ---
 
@@ -112,8 +112,8 @@
 
 | 技能 | 出现次数 |
 | --- | --- |
-| agent | 202 |
-| llm | 38 |
+| agent | 205 |
+| llm | 39 |
 | prompt | 26 |
 | benchmark | 13 |
 | python | 13 |
@@ -132,12 +132,13 @@
 
 ## 各公司岗位
 
-### [MiniMax](jobs/MiniMax.md)（1 个岗位）
+### [MiniMax](jobs/MiniMax.md)（2 个岗位）
 
-_Agent评测 1_
+_Agent评测 1 / 测试开发(AI方向) 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
+| [高级测试开发工程师-Agent应用](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7663024680303872306/detail) | 测试开发(AI方向) | 上海 |  |
 | [大模型评测工程师](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7699463049644443940/detail) | Agent评测 | 北京 |  |
 
 ### [商汤](jobs/商汤.md)（5 个岗位）
@@ -166,9 +167,9 @@ _Agent评测 6 / 大模型/AI测试 1_
 | [社区AI评测产品经理](https://job.xiaohongshu.com/social/position/21336) | Agent评测 | 北京 | 产品经理 |
 | [资深 AI 评测岗（大模型 / Agent）](https://job.xiaohongshu.com/social/position/23153) | Agent评测 | 北京 | 大模型 |
 
-### [快手](jobs/快手.md)（15 个岗位）
+### [快手](jobs/快手.md)（16 个岗位）
 
-_Agent评测 8 / 大模型/AI测试 5 / 测试开发(AI方向) 1 / AI/Agent产品 1_
+_Agent评测 9 / 大模型/AI测试 5 / 测试开发(AI方向) 1 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -181,6 +182,7 @@ _Agent评测 8 / 大模型/AI测试 5 / 测试开发(AI方向) 1 / AI/Agent产�
 | [AI 评测平台产品经理（可灵AI专项）](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31740) | Agent评测 |  |  |
 | [AI美学评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31115) | Agent评测 |  |  |
 | [多模态大模型评测工程师-【可灵AI专项】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31300) | Agent评测 |  |  |
+| [多模态评测算法工程师-【可灵AI】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33836) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33670) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/29782) | Agent评测 |  |  |
 | [大模型评测算法工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/30460) | Agent评测 |  |  |
@@ -280,9 +282,9 @@ _Agent评测 17 / AI/Agent产品 13 / 大模型/AI测试 2 / 测试开发(AI方�
 | [用户产品经理-小美Agent方向](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3939735042&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-美团平台 |
 | [闪购-导购Agent产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4698722766&highlightType=social) | AI/Agent产品 | 北京 | 核心本地商业-闪购事业部 |
 
-### [腾讯](jobs/腾讯.md)（15 个岗位）
+### [腾讯](jobs/腾讯.md)（16 个岗位）
 
-_AI/Agent产品 6 / Agent评测 5 / 大模型/AI测试 3 / 测试开发(AI方向) 1_
+_Agent评测 6 / AI/Agent产品 6 / 大模型/AI测试 3 / 测试开发(AI方向) 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -291,6 +293,7 @@ _AI/Agent产品 6 / Agent评测 5 / 大模型/AI测试 3 / 测试开发(AI方向
 | [腾讯云-音视频测试工程师（测试agent开发方向）](http://careers.tencent.com/jobdesc.html?postId=2100396691214745600) | 大模型/AI测试 | 深圳 | CSIG |
 | [企业微信-测试开发工程师-AI测试提效方向](http://careers.tencent.com/jobdesc.html?postId=2098283820326502400) | 测试开发(AI方向) | 广州 | WXG |
 | [微信基础-大模型评测产品经理](http://careers.tencent.com/jobdesc.html?postId=2109847133833310208) | Agent评测 | 广州 | WXG |
+| [微信小微-后台开发-评测方向](http://careers.tencent.com/jobdesc.html?postId=2130201868272578560) | Agent评测 | 广州 | WXG |
 | [微信小微-大模型算法工程师-评测方向](http://careers.tencent.com/jobdesc.html?postId=2133761239074136064) | Agent评测 | 广州 | WXG |
 | [微信小程序-大模型评测工程师-智能体方向](http://careers.tencent.com/jobdesc.html?postId=2089604837229641728) | Agent评测 | 广州 | WXG |
 | [混元多模态大模型评测（北京/上海/深圳）](http://careers.tencent.com/jobdesc.html?postId=1997884330793394176) | Agent评测 | 深圳 | TEG |
@@ -350,10 +353,10 @@ _AI/Agent产品 14 / Agent评测 10 / 测试开发(AI方向) 5 / 大模型/AI测
 | 北京 | 89 |
 | 深圳 | 12 |
 | 杭州 | 9 |
-| 广州 | 7 |
-| 上海 | 6 |
+| 广州 | 8 |
+| 上海 | 7 |
 | 成都 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-21 07:31。仅供求职参考。*
+*数据自动采集，更新于 2026-12-21 19:07。仅供求职参考。*
